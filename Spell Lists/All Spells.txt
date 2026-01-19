@@ -1,0 +1,5591 @@
+559
+Acid Splash
+0
+Cantrips
+1
+0
+Conjuration
+PHB
+Action
+60 feet
+Instant
+Blade Ward
+0
+Cantrips
+1
+0
+Abjuration
+PHB
+Action
+Self
+1 round
+Booming Blade
+0
+Cantrips
+2
+0
+Evocation
+TCE
+Action
+Self
+1 round
+Chill Touch
+0
+Cantrips
+1
+0
+Necromancy
+PHB
+Action
+120 feet
+1 round
+Control Flames
+0
+Cantrips
+2
+0
+Transmutation
+XGE
+Action
+60 feet
+Instant
+Create Bonfire
+0
+Cantrips
+1
+0
+Conjuration
+XGE
+Action
+60 feet
+Max 1 min
+Dancing Lights
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Max  min
+Druidcraft
+0
+Cantrips
+2
+0
+Transmutation
+PHB
+Action
+30 feet
+Instant
+Eldritch Blast
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Instant
+Encode Thoughts
+0
+Cantrips
+2
+0
+Enchantment
+GGR
+Action
+Self
+8 hrs
+Fire Bolt
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Instant
+Friends
+0
+Cantrips
+1
+0
+Enchantment
+PHB
+Action
+Self
+Max 1 min
+Frostbite
+0
+Cantrips
+1
+0
+Evocation
+XGE
+Action
+60 feet
+Instant
+Green-Flame Blade
+0
+Cantrips
+2
+0
+Evocation
+TCE
+Action
+Self
+Instant
+Guidance
+0
+Cantrips
+1
+0
+Divination
+PHB
+Action
+Touch
+Max 1 min
+Gust
+0
+Cantrips
+2
+0
+Transmutation
+PHB
+Action
+30 feet
+Instant
+Hand of Radiance
+0
+Cantrips
+1
+0
+Evocation
+UA
+Action
+5 feet
+Instant
+Infestation
+0
+Cantrips
+1
+0
+Conjuration
+XGE
+Action
+30 feet
+Instant
+Light
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+Touch
+1 hr
+Lightning Lure
+0
+Cantrips
+1
+0
+Evocation
+TCE
+Action
+Self
+Instant
+Mage Hand
+0
+Cantrips
+1
+0
+Conjuration
+PHB
+Action
+30 feet
+1 min
+Magic Stone
+0
+Cantrips
+1
+0
+Transmutation
+XGE
+Bonus
+Touch
+1 min
+Mending
+0
+Cantrips
+1
+0
+Transmutation
+PHB
+1 min
+Touch
+Instant
+Message
+0
+Cantrips
+1
+0
+Transmutation
+PHB
+Action
+120 feet
+1 round
+Mind Sliver
+0
+Cantrips
+1
+0
+Enchantment
+TCE
+Action
+60 feet
+1 round
+Minor Illusion
+0
+Cantrips
+2
+0
+Illusion
+PHB
+Action
+30 feet
+1 min
+Mold Earth
+0
+Cantrips
+2
+0
+Transmutation
+XGE
+Action
+30 feet
+Instant
+On-Off
+0
+Cantrips
+1
+0
+Transmutation
+UA
+Action
+60 feet
+Instant
+Poison Spray
+0
+Cantrips
+1
+0
+Conjuration
+PHB
+Action
+10 feet
+Instant
+Prestidigitation
+0
+Cantrips
+2
+0
+Transmutation
+PHB
+Action
+10 feet
+1 hr
+Primal Savagery
+0
+Cantrips
+1
+0
+Transmutation
+XGE
+Action
+Self
+Self
+Produce Flame
+0
+Cantrips
+1
+0
+Conjuration
+PHB
+Action
+Self
+10 mins
+Ray of Frost
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Resistance
+0
+Cantrips
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Max  min
+Sacred Flame
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Sapping Sting
+0
+Cantrips
+1
+0
+Necromancy
+EGW
+Action
+30 feet
+Instant
+Shape Water
+0
+Cantrips
+2
+0
+Transmutation
+XGE
+Action
+30 feet
+Instant
+Shillelagh
+0
+Cantrips
+1
+0
+Transmutation
+PHB
+Bonus
+Touch
+1 min
+Shocking Grasp
+0
+Cantrips
+1
+0
+Evocation
+PHB
+Action
+Touch
+Instant
+Spare the Dying
+0
+Cantrips
+1
+0
+Necromancy
+PHB
+Action
+Touch
+Instant
+Sword Burst
+0
+Cantrips
+1
+0
+Conjuration
+TCE
+Action
+Self
+Instant
+Thaumaturgy
+0
+Cantrips
+2
+0
+Transmutation
+PHB
+Action
+30 feet
+1 min
+Thorn Whip
+0
+Cantrips
+1
+0
+Transmutation
+PHB
+Action
+30 feet
+Instant
+Thunderclap
+0
+Cantrips
+1
+0
+Evocation
+XGE
+Action
+Self
+Instant
+Toll the Dead
+0
+Cantrips
+1
+0
+Necromancy
+XGE
+Action
+60 feet
+Instant
+True Strike
+0
+Cantrips
+1
+0
+Divination
+PHB
+Action
+30 feet
+Max  round
+Vicious Mockery
+0
+Cantrips
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+Instant
+Virtue
+0
+Cantrips
+1
+0
+Abjuration
+UA
+Action
+Touch
+1 round
+Word of Radiance
+0
+Cantrips
+1
+0
+Evocation
+XGE
+Action
+5 feet
+Instant
+Absorb Elements
+1
+1st
+1
+0
+Abjuration
+XGE
+Reaction
+Self
+1 round
+Acid Stream
+1
+1st
+1
+0
+Evocation
+UA
+Action
+Self
+Max 1 min
+Alarm
+1
+1st
+1
+0
+Abjuration
+PHB
+Action
+30 feet
+8 hrs
+Animal Friendship
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+24 hrs
+Arcane Weapon
+1
+1st
+1
+0
+Transmutation
+UA
+Bonus
+Self
+Max 1 hr
+Arcanist's Caustic Brew
+1
+1st
+1
+0
+Evocation
+TCE
+Action
+Self
+Max 1 min
+Arcanist's Floating Disk
+1
+1st
+2
+0
+Conjuration
+PHB
+Action
+30 feet
+1 hr
+Arcanist's Hideous Laughter
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Arcanist's Magic Missile
+1
+1st
+2
+0
+Evocation
+AI
+Action
+120 feet
+Instant
+Armor of Agathys
+1
+1st
+1
+0
+Abjuration
+PHB
+Action
+Self
+1 hr
+Arms of Hadar
+1
+1st
+1
+0
+Conjuration
+PHB
+Action
+Self
+Instant
+Bane
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Beast Bond
+1
+1st
+1
+0
+Divination
+XGE
+Action
+Touch
+Max 1 min
+Bless
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Burning Hands
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+Self
+Instant
+Catapult
+1
+1st
+2
+0
+Transmutation
+XGE
+Action
+60 feet
+Instant
+Cause Fear
+1
+1st
+1
+0
+Necromancy
+XGE
+Action
+60 feet
+Max 1 min
+Ceremony
+1
+1st
+1
+1
+Evocation
+XGE
+Action
+Touch
+Instant
+Chaos Bolt
+1
+1st
+1
+1
+Evocation
+XGE
+Action
+120 feet
+Instant
+Charm Person
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+1 hr
+Chromatic Orb
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+90 feet
+Instant
+Color Spray
+1
+1st
+2
+0
+Illusion
+PHB
+Action
+Self
+1 round
+Command
+1
+1st
+2
+0
+Enchantment
+PHB
+Action
+60 feet
+1 round
+Compelled Duel
+1
+1st
+2
+0
+Enchantment
+PHB
+Bonus
+30 feet
+Max 1 min
+Comprehend Languages
+1
+1st
+1
+0
+Divination
+PHB
+Action
+Self
+1 hr
+Create or Destroy Water
+1
+1st
+2
+0
+Transmutation
+PHB
+Action
+30 feet
+Instant
+Cure Wounds
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+Touch
+Instant
+Detect Evil and Good
+1
+1st
+1
+0
+Divination
+PHB
+Action
+Self
+Max 10 mins
+Detect Magic
+1
+1st
+1
+0
+Divination
+PHB
+Action
+Self
+Max 10 mins
+Detect Poison and Disease
+1
+1st
+1
+0
+Divination
+PHB
+Action
+Self
+Max 10 mins
+Disguise Self
+1
+1st
+2
+0
+Illusion
+PHB
+Action
+Self
+1 hr
+Dissonant Whispers
+1
+1st
+2
+0
+Enchantment
+PHB
+Action
+60 feet
+Instant
+Distort Value
+1
+1st
+1
+0
+Illusion
+AI
+1 min
+Touch
+8 hrs
+Divine Favor
+1
+1st
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Earth Tremor
+1
+1st
+1
+0
+Evocation
+XGE
+Action
+Self
+Instant
+Ensnaring Strike
+1
+1st
+2
+0
+Conjuration
+PHB
+Bonus
+Self
+Max 1 min
+Entangle
+1
+1st
+1
+0
+Conjuration
+PHB
+Action
+90 feet
+Max 1 min
+Expeditious Retreat
+1
+1st
+1
+0
+Transmutation
+PHB
+Bonus
+Self
+Max 10 mins
+Faerie Fire
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Max 1 min
+False Life
+1
+1st
+1
+0
+Necromancy
+PHB
+Action
+Self
+1 hr
+Feather Fall
+1
+1st
+1
+0
+Transmutation
+PHB
+Reaction
+60 feet
+1 min
+Find Familiar
+1
+1st
+1
+1
+Conjuration
+PHB
+1 hr
+10 feet
+Instant
+Fog Cloud
+1
+1st
+1
+0
+Conjuration
+PHB
+Action
+120 feet
+Max 1 hr
+Frost Fingers
+1
+1st
+1
+0
+Evocation
+IDRotF
+Action
+Self
+Instant
+Gift of Alacrity
+1
+1st
+1
+0
+Divination
+EGW
+1 min
+Touch
+8 hrs
+Goodberry
+1
+1st
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Instant
+Grease
+1
+1st
+1
+0
+Conjuration
+PHB
+Action
+60 feet
+1 min
+Guiding Bolt
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+120 feet
+1 round
+Guiding Hand
+1
+1st
+2
+0
+Divination
+UA
+1 min
+5 feet
+Max 8 hrs
+Hail of Thorns
+1
+1st
+1
+0
+Conjuration
+PHB
+Bonus
+Self
+Max 1 min
+Healing Elixir
+1
+1st
+1
+0
+Conjuration
+UA
+1 min
+Self
+24 hrs
+Healing Word
+1
+1st
+1
+0
+Evocation
+PHB
+Bonus
+60 feet
+Instant
+Hellish Rebuke
+1
+1st
+1
+0
+Evocation
+PHB
+Reaction
+60 feet
+Instant
+Heroism
+1
+1st
+1
+0
+Enchantment
+PHB
+Action
+Touch
+Max 1 min
+Hex
+1
+1st
+2
+0
+Enchantment
+PHB
+Bonus
+90 feet
+Max 1 hr
+Hunter's Mark
+1
+1st
+1
+0
+Divination
+PHB
+Bonus
+90 feet
+Max 1 hr
+Ice Knife
+1
+1st
+1
+0
+Conjuration
+XGE
+Action
+60 feet
+Instant
+Id Insinuation
+1
+1st
+1
+0
+Enchantment
+UA
+Action
+60 feet
+Max 1 min
+Identify
+1
+1st
+1
+0
+Divination
+PHB
+1 min
+Touch
+Instant
+Illusory Script
+1
+1st
+2
+0
+Illusion
+PHB
+1 min
+Touch
+10 days
+Infallible Relay
+1
+1st
+2
+0
+Divination
+UA
+1 min
+Self
+Max 10 mins
+Inflict Wounds
+1
+1st
+1
+0
+Necromancy
+PHB
+Action
+Touch
+Instant
+Jump
+1
+1st
+1
+0
+Transmutation
+PHB
+Action
+Touch
+1 min
+Longstrider
+1
+1st
+1
+0
+Transmutation
+PHB
+Action
+Touch
+1 hr
+Mage Armor
+1
+1st
+1
+0
+Abjuration
+PHB
+Action
+Touch
+8 hrs
+Magic Missile
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Instant
+Magnify Gravity
+1
+1st
+2
+0
+Transmutation
+EGW
+Action
+60 feet
+1 round
+Protection from Evil and Good
+1
+1st
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Max 10 mins
+Puppet
+1
+1st
+1
+0
+Enchantment
+UA
+Action
+120 feet
+Instant
+Purify Food and Drink
+1
+1st
+1
+0
+Transmutation
+PHB
+Action
+10 feet
+Instant
+Ray of Sickness
+1
+1st
+1
+0
+Necromancy
+PHB
+Action
+60 feet
+Instant
+Remote Access
+1
+1st
+1
+0
+Transmutation
+UA
+Action
+120 feet
+10 mins
+Sanctuary
+1
+1st
+1
+0
+Abjuration
+PHB
+Bonus
+30 feet
+1 min
+Searing Smite
+1
+1st
+2
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Sense Emotion
+1
+1st
+1
+0
+Divination
+UA
+Action
+Self
+Max 1 min
+Shield
+1
+1st
+1
+0
+Abjuration
+PHB
+Reaction
+Self
+1 round
+Shield of Faith
+1
+1st
+1
+0
+Abjuration
+PHB
+Bonus
+60 feet
+Max 1 min
+Silent Image
+1
+1st
+2
+0
+Illusion
+PHB
+Action
+60 feet
+Max 10 mins
+Silvery Barbs
+1
+1st
+1
+0
+Enchantment
+SCC
+Reaction
+60 feet
+Instant
+Sleep
+1
+1st
+2
+0
+Enchantment
+PHB
+Action
+90 feet
+1 min
+Snare
+1
+1st
+2
+0
+Abjuration
+XGE
+1 min
+Touch
+Til Dispelled
+Speak with Animals
+1
+1st
+1
+0
+Divination
+PHB
+Action
+Self
+10 mins
+Sudden Awakening
+1
+1st
+1
+0
+Enchantment
+UA
+Bonus
+10 feet
+Instant
+Thunderous Smite
+1
+1st
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Thunderwave
+1
+1st
+1
+0
+Evocation
+PHB
+Action
+Self
+Instant
+Unearthly Chorus
+1
+1st
+2
+0
+Illusion
+UA
+Action
+Self
+Max 10 mins
+Unseen Servant
+1
+1st
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+1 hr
+Wild Cunning
+1
+1st
+2
+0
+Transmutation
+UA
+Action
+120 feet
+Instant
+Witch Bolt
+1
+1st
+2
+0
+Evocation
+PHB
+Action
+30 feet
+Max 1 min
+Wrathful Smite
+1
+1st
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Zephyr Strike
+1
+1st
+1
+0
+Transmutation
+XGE
+Bonus
+Self
+Max 1 min
+Aid
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+30 feet
+8 hrs
+Air Bubble
+2
+2nd
+1
+0
+Conjuration
+AAG
+Action
+60 feet
+24 hrs
+Alter Self
+2
+2nd
+1
+1
+Transmutation
+PHB
+Action
+Self
+Max 1 hr
+Animal Messenger
+2
+2nd
+2
+0
+Enchantment
+PHB
+Action
+30 feet
+24 hrs
+Arcane Hacking
+2
+2nd
+1
+0
+Transmutation
+UA
+Action
+Self
+Max 1 hr
+Arcane Lock
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Til Dispelled
+Arcanist's Acid Arrow
+2
+2nd
+1
+0
+Evocation
+PHB
+Action
+90 feet
+Instant
+Arcanist's Binding Ice
+2
+2nd
+1
+0
+Evocation
+FTD
+Action
+Self
+Instant
+Arcanist's Earthen Grasp
+2
+2nd
+2
+0
+Transmutation
+XGE
+Action
+30 feet
+Max 1 min
+Arcanist's Glowing Coin
+2
+2nd
+1
+0
+Enchantment
+AI
+Action
+60 feet
+1 min
+Arcanist's Magic Aura
+2
+2nd
+2
+0
+Illusion
+PHB
+Action
+Touch
+24 hrs
+Arcanist's Mind Whip
+2
+2nd
+1
+0
+Enchantment
+TCE
+Action
+90 feet
+1 round
+Arcanist's Mischief
+2
+2nd
+2
+0
+Illusion
+FTD
+Action
+60 feet
+Max 1 min
+Arcanist's Scorcher
+2
+2nd
+1
+0
+Evocation
+XGE
+Action
+30 feet
+Instant
+Arcanist's Snowball Swarm
+2
+2nd
+1
+0
+Evocation
+XGE
+Action
+90 feet
+Instant
+Augury
+2
+2nd
+2
+0
+Divination
+PHB
+1 min
+Self
+Instant
+Barkskin
+2
+2nd
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Max 1 hr
+Beast Sense
+2
+2nd
+1
+0
+Divination
+PHB
+Action
+Touch
+Max 1 hr
+Blindness-Deafness
+2
+2nd
+1
+0
+Necromancy
+PHB
+Action
+30 feet
+1 min
+Blur
+2
+2nd
+1
+0
+Illusion
+PHB
+Action
+Self
+Max 1 min
+Borrowed Knowledge
+2
+2nd
+1
+0
+Divination
+SCC
+Action
+Self
+1 hr
+Branding Smite
+2
+2nd
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Calm Emotions
+2
+2nd
+2
+0
+Enchantment
+PHB
+Action
+60 feet
+Max 1 min
+Cloud of Daggers
+2
+2nd
+1
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 1 min
+Continual Flame
+2
+2nd
+1
+0
+Evocation
+PHB
+Action
+Touch
+Til Dispelled
+Cordon of Arrows
+2
+2nd
+2
+0
+Transmutation
+PHB
+Action
+5 feet
+8 hrs
+Crown of Madness
+2
+2nd
+2
+0
+Enchantment
+PHB
+Action
+120 feet
+Max 1 min
+Darkness
+2
+2nd
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Max 10 mins
+Darkvision
+2
+2nd
+1
+0
+Transmutation
+PHB
+Action
+Touch
+8 hrs
+Detect Thoughts
+2
+2nd
+1
+1
+Divination
+PHB
+Action
+Touch
+Max 1 min
+Digital Phantom
+2
+2nd
+1
+0
+Abjuration
+UA
+Action
+Self
+Max 1 hr
+Dragon's Breath
+2
+2nd
+1
+0
+Transmutation
+XGE
+Bonus
+Touch
+Max 1 min
+Dust Devil
+2
+2nd
+2
+0
+Conjuration
+XGE
+Action
+60 feet
+Max 1 min
+Earthbind
+2
+2nd
+1
+0
+Transmutation
+XGE
+Action
+300 feet
+Max 1 min
+Enhance Ability
+2
+2nd
+2
+0
+Transmutation
+PHB
+Action
+Touch
+Max 1 hr
+Enlarge-Reduce
+2
+2nd
+1
+1
+Transmutation
+PHB
+Action
+30 feet
+Max 1 min
+Enthrall
+2
+2nd
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+1 min
+Find Steed
+2
+2nd
+2
+0
+Conjuration
+PHB
+10 mins
+30 feet
+Instant
+Find Traps
+2
+2nd
+1
+0
+Divination
+PHB
+Action
+120 feet
+Instant
+Find Vehicle
+2
+2nd
+1
+1
+Conjuration
+UA
+10 mins
+30 feet
+8 hrs
+Flame Blade
+2
+2nd
+2
+0
+Evocation
+PHB
+Bonus
+Self
+Max 10 mins
+Flaming Sphere
+2
+2nd
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 1 min
+Flock of Familiars
+2
+2nd
+2
+0
+Conjuration
+LLK
+1 min
+Touch
+1 hr
+Fortune's Favor
+2
+2nd
+2
+0
+Divination
+EGW
+Action
+60 feet
+1 hr
+Gentle Repose
+2
+2nd
+1
+0
+Necromancy
+PHB
+Action
+Touch
+10 days
+Gift of Gab
+2
+2nd
+1
+0
+Enchantment
+AI
+Reaction
+Self
+Instant
+Gust of Wind
+2
+2nd
+2
+0
+Evocation
+XGE
+Action
+Self
+Max 1 min
+Healing Spirit
+2
+2nd
+2
+0
+Conjuration
+XGE
+Bonus
+60 feet
+Max 1 min
+Heat Metal
+2
+2nd
+2
+0
+Transmutation
+PHB
+Action
+60 feet
+Max 1 min
+Hold Person
+2
+2nd
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+Max 1 min
+Immovable Object
+2
+2nd
+2
+0
+Transmutation
+EGW
+Action
+Touch
+1 hr
+Invisibility
+2
+2nd
+1
+0
+Illusion
+PHB
+Action
+Touch
+Max 1 hr
+Kinetic Jaunt
+2
+2nd
+1
+0
+Transmutation
+SCC
+Bonus
+Self
+Max 1 min
+Knock
+2
+2nd
+1
+0
+Transmutation
+PHB
+Action
+60 feet
+Instant
+Lesser Restoration
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Instant
+Levitate
+2
+2nd
+2
+0
+Transmutation
+PHB
+Action
+60 feet
+Max 10 mins
+Locate Animals or Plants
+2
+2nd
+1
+0
+Divination
+PHB
+Action
+Self
+Instant
+Locate Object
+2
+2nd
+1
+0
+Divination
+PHB
+Action
+Self
+Max 10 mins
+Magic Mouth
+2
+2nd
+2
+0
+Illusion
+PHB
+1 min
+30 feet
+Til Dispelled
+Magic Weapon
+2
+2nd
+1
+0
+Transmutation
+PHB
+Bonus
+Touch
+Max 1 hr
+Mental Barrier
+2
+2nd
+1
+0
+Abjuration
+UA
+Reaction
+Self
+1 round
+Mind Spike
+2
+2nd
+1
+0
+Divination
+XGE
+Action
+60 feet
+Max 1 hr
+Mind Thrust
+2
+2nd
+1
+0
+Enchantment
+UA
+Bonus
+60 feet
+1 round
+Mirror Image
+2
+2nd
+2
+0
+Illusion
+PHB
+Action
+Self
+1 min
+Misty Step
+2
+2nd
+1
+0
+Conjuration
+PHB
+Bonus
+Self
+Instant
+Moonbeam
+2
+2nd
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Max 1 min
+Pass without Trace
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 1 hr
+Phantasmal Force
+2
+2nd
+1
+1
+Illusion
+PHB
+Action
+60 feet
+Max 1 min
+Prayer of Healing
+2
+2nd
+1
+0
+Evocation
+PHB
+10 mins
+Touch
+Instant
+Protection from Poison
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+1 hr
+Pyrotechnics
+2
+2nd
+1
+0
+Transmutation
+XGE
+Action
+60 feet
+Instant
+Ray of Enfeeblement
+2
+2nd
+1
+0
+Necromancy
+PHB
+Action
+60 feet
+Max 1 min
+Rope Trick
+2
+2nd
+2
+0
+Transmutation
+PHB
+Action
+Touch
+1 hr
+Scorching Ray
+2
+2nd
+1
+0
+Evocation
+PHB
+Action
+120 feet
+Instant
+See Invisibility
+2
+2nd
+1
+0
+Divination
+PHB
+Action
+Self
+1 hr
+Shadow Blade
+2
+2nd
+2
+0
+Illusion
+XGE
+Bonus
+Self
+Max 1 min
+Shatter
+2
+2nd
+2
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Silence
+2
+2nd
+1
+0
+Illusion
+PHB
+Action
+120 feet
+Max 10 mins
+Skywrite
+2
+2nd
+1
+0
+Transmutation
+XGE
+Action
+Sight
+Max 1 day
+Spider Climb
+2
+2nd
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Max 1 hr
+Spike Growth
+2
+2nd
+1
+0
+Transmutation
+PHB
+Action
+150 feet
+Max 10 mins
+Spiritual Weapon
+2
+2nd
+2
+0
+Evocation
+PHB
+Bonus
+60 feet
+1 min
+Suggestion
+2
+2nd
+2
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 8 hrs
+Summon Beast
+2
+2nd
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Thought Shield
+2
+2nd
+1
+0
+Abjuration
+UA
+Action
+Touch
+8 hrs
+Vortex Warp
+2
+2nd
+1
+0
+Conjuration
+SCC
+Action
+90 feet
+Instant
+Warding Bond
+2
+2nd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+1 hr
+Warding Wind
+2
+2nd
+1
+0
+Evocation
+XGE
+Action
+Self
+Max 10 mins
+Web
+2
+2nd
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 1 hr
+Wither and Bloom
+2
+2nd
+2
+0
+Necromancy
+SCC
+Action
+60 feet
+Instant
+Wristpocket
+2
+2nd
+1
+0
+Conjuration
+EGW
+Action
+Self
+Max 1 hr
+Zone of Truth
+2
+2nd
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+10 mins
+Animate Dead
+3
+3rd
+1
+1
+Necromancy
+PHB
+1 min
+10 feet
+Instant
+Arcanist's Minute Meteors
+3
+3rd
+2
+0
+Evocation
+XGE
+Action
+120 feet
+Max 10 mins
+Arcanist's Stride
+3
+3rd
+1
+0
+Transmutation
+FTD
+Bonus
+Self
+Max 1 min
+Arcanist's Tiny Hut
+3
+3rd
+2
+0
+Evocation
+PHB
+1 min
+Self
+8 hrs
+Arcanist's Tower
+3
+3rd
+1
+1
+Conjuration
+LLK
+10 mins
+30 feet
+24 hrs
+Aura of Vitality
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+Self
+Max 1 min
+Beacon of Hope
+3
+3rd
+1
+0
+Abjuration
+PHB
+Action
+30 feet
+Max 1 min
+Bestow Curse
+3
+3rd
+2
+0
+Necromancy
+PHB
+Action
+Touch
+Max 1 min
+Blinding Smite
+3
+3rd
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Blink
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+Self
+1 min
+Call Lightning
+3
+3rd
+2
+0
+Conjuration
+PHB
+Action
+120 feet
+Max 10 mins
+Catnap
+3
+3rd
+1
+0
+Enchantment
+XGE
+Action
+30 feet
+10 mins
+Clairvoyance
+3
+3rd
+2
+0
+Divination
+PHB
+10 mins
+1 mile
+Max 10 mins
+Conjure Animals
+3
+3rd
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 1 hr
+Conjure Barrage
+3
+3rd
+1
+0
+Conjuration
+PHB
+Action
+Self
+Instant
+Conjure Lesser Demon
+3
+3rd
+2
+0
+Conjuration
+UA
+Action
+60 feet
+Max 1 hr
+Counterspell
+3
+3rd
+1
+0
+Abjuration
+PHB
+Reaction
+60 feet
+Instant
+Create Food and Water
+3
+3rd
+1
+0
+Conjuration
+PHB
+Action
+30 feet
+Instant
+Crusader's Mantle
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+Self
+Max 1 min
+Daylight
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+60 feet
+1 hr
+Dispel Magic
+3
+3rd
+1
+0
+Abjuration
+PHB
+Action
+120 feet
+Instant
+Elemental Weapon
+3
+3rd
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Max 1 hr
+Enemies Abound
+3
+3rd
+2
+0
+Enchantment
+XGE
+Action
+120 feet
+Max 1 min
+Erupting Earth
+3
+3rd
+1
+0
+Transmutation
+XGE
+Action
+120 feet
+Instant
+Fast Friends
+3
+3rd
+2
+0
+Enchantment
+AI
+Action
+30 feet
+Max 1 hr
+Fear
+3
+3rd
+1
+0
+Illusion
+PHB
+Action
+Self
+Max 1 min
+Feign Death
+3
+3rd
+2
+0
+Necromancy
+PHB
+Action
+Touch
+1 hr
+Fireball
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+150 feet
+Instant
+Flame Arrows
+3
+3rd
+1
+0
+Transmutation
+XGE
+Action
+Touch
+Max 1 hr
+Flame Stride
+3
+3rd
+1
+0
+Transmutation
+UA
+Bonus
+Self
+Max 1 min
+Fly
+3
+3rd
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Max 10 min
+Gaseous Form
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+Touch
+Max 1 hr
+Glyph of Warding
+3
+3rd
+1
+1
+Abjuration
+PHB
+1 hr
+Touch
+Til Dispelled
+Haste
+3
+3rd
+1
+0
+Transmutation
+PHB
+Action
+30 feet
+Max 1 min
+Haywire
+3
+3rd
+1
+1
+Enchantment
+UA
+Action
+90 feet
+Max 1 min
+Hunger of Hadar
+3
+3rd
+2
+0
+Conjuration
+PHB
+Action
+150 feet
+Max 1 min
+Hypnotic Pattern
+3
+3rd
+1
+0
+Illusion
+PHB
+Action
+120 feet
+Max 1 min
+Incite Greed
+3
+3rd
+2
+0
+Enchantment
+AI
+Action
+30 feet
+Max 1 min
+Intellect Fortress
+3
+3rd
+1
+0
+Abjuration
+TCE
+Action
+30 feet
+Max 1 hr
+Invisibility to Cameras
+3
+3rd
+1
+0
+Illusion
+UA
+Action
+10 feet
+Max 1 min
+Life Transference
+3
+3rd
+1
+0
+Necromancy
+XGE
+Action
+30 feet
+Instant
+Lightning Arrow
+3
+3rd
+2
+0
+Transmutation
+PHB
+Bonus
+Self
+Max 1 min
+Lightning Bolt
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+Self
+Instant
+Linked Glyphs
+3
+3rd
+1
+1
+Abjuration
+AitFR-AVT
+1 hr
+Touch
+Til Dispelled
+Magic Circle
+3
+3rd
+2
+0
+Abjuration
+PHB
+1 min
+10 feet
+1 hr
+Major Image
+3
+3rd
+1
+1
+Illusion
+PHB
+Action
+120 feet
+Max 10 mins
+Mass Healing Word
+3
+3rd
+1
+0
+Evocation
+PHB
+Bonus
+60 feet
+Instant
+Meld into Stone
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+Touch
+8 hrs
+Motivational Speech
+3
+3rd
+1
+0
+Enchantment
+AI
+1 hr
+60 feet
+1 hr
+Nondetection
+3
+3rd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+8 hrs
+Phantom Steed
+3
+3rd
+1
+0
+Illusion
+PHB
+Action
+30 feet
+1 hr
+Plant Growth
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+150 feet
+Instant
+Protection from Ballistics
+3
+3rd
+1
+0
+Abjuration
+UA
+Action
+Touch
+Max 10 mins
+Protection from Energy
+3
+3rd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Max 1 hr
+Psionic Blast
+3
+3rd
+1
+0
+Evocation
+UA
+Action
+Self
+Instant
+Pulse Wave
+3
+3rd
+2
+0
+Evocation
+EGW
+Action
+Self
+Instant
+Remove Curse
+3
+3rd
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Instant
+Revivify
+3
+3rd
+1
+0
+Necromancy
+PHB
+Action
+Touch
+Instant
+Sending
+3
+3rd
+1
+0
+Evocation
+PHB
+Action
+Unlimited
+1 round
+Sleet Storm
+3
+3rd
+1
+0
+Conjuration
+PHB
+Action
+120 feet
+Max 1 min
+Slow
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+120 feet
+Max 1 min
+Speak with Dead
+3
+3rd
+2
+0
+Necromancy
+PHB
+Action
+10 feet
+10 mins
+Speak with Plants
+3
+3rd
+2
+0
+Transmutation
+PHB
+Action
+Self
+10 mins
+Spirit Guardians
+3
+3rd
+2
+0
+Conjuration
+PHB
+Action
+Self
+Max 10 mins
+Spirit Shroud
+3
+3rd
+2
+0
+Necromancy
+TCE
+Bonus
+Self
+Max 1 min
+Stinking Cloud
+3
+3rd
+2
+0
+Conjuration
+PHB
+Action
+90 feet
+Max 1 min
+Summon Fey
+3
+3rd
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Lesser Demons
+3
+3rd
+1
+1
+Conjuration
+XGE
+Action
+60 feet
+Max 1 hr
+Summon Shadowspawn
+3
+3rd
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Undead
+3
+3rd
+1
+1
+Necromancy
+TCE
+Action
+90 feet
+Max 1 hr
+Thunder Step
+3
+3rd
+2
+0
+Conjuration
+XGE
+Action
+90 feet
+Instant
+Tidal Wave
+3
+3rd
+1
+0
+Conjuration
+XGE
+Action
+120 feet
+Instant
+Tiny Servant
+3
+3rd
+2
+0
+Transmutation
+XGE
+1 min
+Touch
+8 hrs
+Tongues
+3
+3rd
+1
+0
+Divination
+PHB
+Action
+Touch
+1 hr
+Vampiric Touch
+3
+3rd
+1
+0
+Necromancy
+PHB
+Action
+Self
+Max 1 min
+Wall of Sand
+3
+3rd
+1
+0
+Evocation
+XGE
+Action
+90 feet
+Max 10 mins
+Wall of Water
+3
+3rd
+2
+0
+Evocation
+XGE
+Action
+60 feet
+Max 10 mins
+Water Breathing
+3
+3rd
+1
+0
+Transmutation
+PHB
+Action
+30 feet
+24 hrs
+Water Walk
+3
+3rd
+1
+0
+Transmutation
+PHB
+Action
+30 feet
+1 hr
+Wind Wall
+3
+3rd
+2
+0
+Evocation
+PHB
+Action
+120 feet
+Max 1 min
+Arcane Eye
+4
+4th
+1
+0
+Divination
+PHB
+Action
+30 feet
+Max 1 hr
+Arcanist's Black Tentacles
+4
+4th
+2
+0
+Conjuration
+PHB
+Action
+90 feet
+Max 1 min
+Arcanist's Faithful Hound
+4
+4th
+2
+0
+Conjuration
+PHB
+Action
+30 feet
+8 hrs
+Arcanist's Private Sanctum
+4
+4th
+1
+1
+Abjuration
+PHB
+Action
+120 feet
+24 hrs
+Arcanist's Psychic Lance
+4
+4th
+2
+0
+Enchantment
+FTD
+Action
+120 feet
+Instant
+Arcanist's Resilient Sphere
+4
+4th
+2
+0
+Evocation
+PHB
+Action
+30 feet
+Max 1 min
+Arcanist's Secret Chest
+4
+4th
+2
+0
+Conjuration
+PHB
+Action
+Touch
+Instant
+Arcanist's Speedy Courier
+4
+4th
+1
+1
+Conjuration
+LLK
+Action
+10 feet
+10 mins
+Aura of Life
+4
+4th
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 10 mins
+Aura of Purity
+4
+4th
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 10 mins
+Banishment
+4
+4th
+2
+0
+Abjuration
+PHB
+Action
+60 feet
+Max 1 mins
+Blight
+4
+4th
+2
+0
+Necromancy
+PHB
+Action
+30 feet
+Instant
+Charm Monster
+4
+4th
+1
+0
+Enchantment
+XGE
+Action
+30 feet
+1 hr
+Compulsion
+4
+4th
+2
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Confusion
+4
+4th
+1
+1
+Enchantment
+PHB
+Action
+90 feet
+Max 1 min
+Conjure Barlgura
+4
+4th
+2
+0
+Conjuration
+UA
+Action
+60 feet
+10 mins
+Conjure Knowbot
+4
+4th
+1
+1
+Conjuration
+UA
+Action
+Touch
+10 mins
+Conjure Minor Elementals
+4
+4th
+2
+0
+Conjuration
+PHB
+1 min
+90 feet
+Max 1 hr
+Conjure Shadow Demon
+4
+4th
+1
+1
+Conjuration
+UA
+Action
+60 feet
+Max 1 hr
+Conjure Woodland Beings
+4
+4th
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 1 hr
+Control Water
+4
+4th
+1
+1
+Transmutation
+PHB
+Action
+300 feet
+Max 10 mins
+Death Ward
+4
+4th
+1
+0
+Abjuration
+PHB
+Action
+Touch
+8 hrs
+Dimension Door
+4
+4th
+2
+0
+Conjuration
+PHB
+Action
+500 feet
+Instant
+Divination
+4
+4th
+2
+0
+Divination
+PHB
+Action
+Self
+Instant
+Dominate Beast
+4
+4th
+1
+1
+Enchantment
+PHB
+Action
+60 feet
+Max 1 min
+Ego Whip
+4
+4th
+1
+0
+Enchantment
+UA
+Action
+30 feet
+Max 1 min
+Elemental Bane
+4
+4th
+2
+0
+Transmutation
+XGE
+Action
+90 feet
+Max 1 min
+Fabricate
+4
+4th
+2
+0
+Transmutation
+PHB
+10 mins
+120 feet
+Instant
+Find Greater Steed
+4
+4th
+2
+0
+Conjuration
+XGE
+10 mins
+30 feet
+Instant
+Fire Shield
+4
+4th
+1
+0
+Evocation
+PHB
+Action
+Self
+10 mins
+Freedom of Movement
+4
+4th
+1
+0
+Abjuration
+PHB
+Action
+Touch
+1 hr
+Giant Insect
+4
+4th
+2
+0
+Transmutation
+PHB
+Action
+30 feet
+Max 10 mins
+Grasping Vine
+4
+4th
+1
+0
+Conjuration
+PHB
+Bonus
+30 feet
+Max 1 min
+Gravity Sinkhole
+4
+4th
+1
+0
+Evocation
+EGW
+Action
+120 feet
+Instant
+Greater Invisibility
+4
+4th
+1
+0
+Illusion
+PHB
+Action
+Touch
+Max 1 min
+Guardian of Faith
+4
+4th
+1
+0
+Conjuration
+PHB
+Action
+30 feet
+8 hrs
+Guardian of Nature
+4
+4th
+2
+0
+Transmutation
+XGE
+Bonus
+Self
+Max 1 min
+Hallucinatory Terrain
+4
+4th
+2
+0
+Illusion
+PHB
+10 mins
+300 feet
+24 hrs
+Ice Storm
+4
+4th
+1
+0
+Evocation
+PHB
+Action
+300 feet
+Instant
+Locate Creature
+4
+4th
+2
+0
+Divination
+PHB
+Action
+Self
+Max 1 hr
+Phantasmal Killer
+4
+4th
+1
+0
+Illusion
+PHB
+Action
+120 feet
+Max 1 min
+Polymorph
+4
+4th
+2
+0
+Transmutation
+PHB
+Action
+60 feet
+Max 1 hr
+Shadow of Moil
+4
+4th
+1
+0
+Necromancy
+XGE
+Action
+Self
+Max 1 min
+Sickening Radiance
+4
+4th
+1
+0
+Evocation
+XGE
+Action
+120 feet
+Max 10 mins
+Staggering Smite
+4
+4th
+1
+0
+Evocation
+PHB
+Bonus
+Self
+Max 1 min
+Stone Shape
+4
+4th
+1
+0
+Transmutation
+PHB
+Action
+Touch
+Instant
+Stoneskin
+4
+4th
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Max 1 hr
+Storm Sphere
+4
+4th
+2
+0
+Evocation
+XGE
+Action
+150 feet
+Max 1 min
+Summon Aberration
+4
+4th
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Construct
+4
+4th
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Elemental
+4
+4th
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Greater Demon
+4
+4th
+1
+1
+Conjuration
+XGE
+Action
+60 feet
+Max 1 hr
+Synchronicity
+4
+4th
+2
+0
+Enchantment
+UA
+Action
+Touch
+Max 1 hr
+System Backdoor
+4
+4th
+2
+0
+Transmutation
+UA
+1 min
+Self
+Max 1 hr
+Vitriolic Sphere
+4
+4th
+1
+0
+Evocation
+XGE
+Action
+150 feet
+Instant
+Wall of Fire
+4
+4th
+2
+0
+Evocation
+PHB
+Action
+120 feet
+Max 1 min
+Watery Sphere
+4
+4th
+1
+1
+Conjuration
+XGE
+Action
+90 feet
+Max 1 min
+Animate Objects
+5
+5th
+1
+1
+Transmutation
+PHB
+Action
+120 feet
+Max 1 min
+Antilife Shell
+5
+5th
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 1 hr
+Arcanist's Hand
+5
+5th
+1
+1
+Evocation
+PHB
+Action
+120 feet
+Max 1 min
+Arcanist's Telepathic Bond
+5
+5th
+1
+0
+Divination
+PHB
+Action
+30 feet
+1 hr
+Awaken
+5
+5th
+2
+0
+Transmutation
+PHB
+8 hrs
+Touch
+Instant
+Banishing Smite
+5
+5th
+1
+0
+Abjuration
+PHB
+Bonus
+Self
+Max 1 min
+Circle of Power
+5
+5th
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 10 mins
+Cloudkill
+5
+5th
+2
+0
+Conjuration
+PHB
+Action
+120 feet
+Max 10 mins
+Commune
+5
+5th
+2
+0
+Divination
+UA
+1 min
+Self
+1 min
+Commune with City
+5
+5th
+2
+0
+Divination
+PHB
+1 min
+Self
+Instant
+Commune with Nature
+5
+5th
+2
+0
+Divination
+PHB
+1 min
+Self
+Instant
+Cone of Cold
+5
+5th
+1
+0
+Evocation
+PHB
+Action
+Self
+Instant
+Conjure Elemental
+5
+5th
+2
+0
+Conjuration
+PHB
+Action
+90 feet
+Max 1 hr
+Conjure Volley
+5
+5th
+1
+0
+Conjuration
+PHB
+Action
+150 feet
+Instant
+Conjure Vrock
+5
+5th
+2
+0
+Conjuration
+UA
+Action
+60 feet
+Max 1 hr
+Contact Other Plane
+5
+5th
+2
+0
+Divination
+PHB
+1 min
+Self
+1 min
+Contagion
+5
+5th
+1
+1
+Necromancy
+PHB
+Action
+Touch
+7 days
+Control Winds
+5
+5th
+1
+1
+Transmutation
+XGE
+Action
+300 feet
+Max 1 hr
+Create Spelljamming Helm
+5
+5th
+1
+0
+Transmutation
+AAG
+Action
+Touch
+Instant
+Creation
+5
+5th
+2
+0
+Illusion
+PHB
+1 min
+30 feet
+Special
+Danse Macabre
+5
+5th
+1
+1
+Necromancy
+XGE
+Action
+60 feet
+Max 1 hr
+Dawn
+5
+5th
+1
+0
+Evocation
+XGE
+Action
+60 feet
+Max 1 min
+Destructive Wave
+5
+5th
+1
+0
+Evocation
+PHB
+Action
+Self
+Instant
+Dispel Evil and Good
+5
+5th
+2
+0
+Abjuration
+PHB
+Action
+Self
+Max 1 min
+Dominate Person
+5
+5th
+1
+1
+Enchantment
+PHB
+Action
+60 feet
+Max 1 min
+Dream
+5
+5th
+1
+1
+Illusion
+TCE
+1 min
+Special
+8 hrs
+Enervation
+5
+5th
+2
+0
+Necromancy
+XGE
+Action
+60 feet
+Max 1 min
+Far Step
+5
+5th
+1
+0
+Conjuration
+XGE
+Bonus
+Self
+Max 1 min
+Flame Strike
+5
+5th
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Geas
+5
+5th
+2
+0
+Enchantment
+PHB
+1 min
+60 feet
+30 days
+Greater Restoration
+5
+5th
+1
+0
+Abjuration
+PHB
+Action
+Touch
+Instant
+Hallow
+5
+5th
+1
+1
+Evocation
+PHB
+24 hrs
+Touch
+Til Dispelled
+Hold Monster
+5
+5th
+1
+0
+Enchantment
+PHB
+Action
+90 feet
+Max 1 min
+Holy Weapon
+5
+5th
+2
+0
+Evocation
+XGE
+Bonus
+Touch
+Max 1 hr
+Immolation
+5
+5th
+1
+0
+Evocation
+XGE
+Action
+90 feet
+Max 1 min
+Infernal Calling
+5
+5th
+1
+1
+Conjuration
+XGE
+1 min
+90 feet
+Max 1 hr
+Insect Plague
+5
+5th
+2
+0
+Conjuration
+PHB
+Action
+300 feet
+Max 10 mins
+Legend Lore
+5
+5th
+2
+0
+Divination
+PHB
+10 mins
+Self
+Instant
+Maelstrom
+5
+5th
+1
+0
+Evocation
+XGE
+Action
+120 feet
+Max 1 min
+Mass Cure Wounds
+5
+5th
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Mislead
+5
+5th
+1
+0
+Illusion
+PHB
+Action
+Self
+Max 1 hr
+Modify Memory
+5
+5th
+1
+1
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Negative Energy Flood
+5
+5th
+1
+0
+Necromancy
+XGE
+Action
+60 feet
+Instant
+Passwall
+5
+5th
+1
+0
+Transmutation
+PHB
+Action
+30 feet
+1 hr
+Planar Binding
+5
+5th
+2
+0
+Abjuration
+PHB
+1 hr
+60 feet
+24 hrs
+Raise Dead
+5
+5th
+2
+0
+Necromancy
+PHB
+Action
+Touch
+Instant
+Reincarnate
+5
+5th
+1
+1
+Transmutation
+PHB
+Action
+Touch
+Instant
+Scrying
+5
+5th
+1
+1
+Divination
+PHB
+10 mins
+Self
+Max 10 mins
+Seeming
+5
+5th
+2
+0
+Illusion
+PHB
+Action
+30 feet
+8 hrs
+Shutdown
+5
+5th
+1
+0
+Transmutation
+UA
+Action
+120 feet
+Max 1 min
+Skill Empowerment
+5
+5th
+1
+0
+Transmutation
+XGE
+Action
+Touch
+Max 1 hr
+Steel Wind Strike
+5
+5th
+1
+0
+Conjuration
+XGE
+Action
+30 feet
+Instant
+Summon Celestial
+5
+5th
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Summon Draconic Spirit
+5
+5th
+1
+1
+Conjuration
+FTD
+Action
+60 feet
+Max 1 hr
+Swift Quiver
+5
+5th
+1
+0
+Transmutation
+PHB
+Bonus
+Touch
+Max 1 min
+Synaptic Static
+5
+5th
+2
+0
+Enchantment
+XGE
+Action
+120 feet
+Instant
+Telekinesis
+5
+5th
+1
+1
+Transmutation
+PHB
+Action
+60 feet
+Max 10 mins
+Teleportation Circle
+5
+5th
+2
+0
+Conjuration
+PHB
+1 min
+10 feet
+1 round
+Temporal Shunt
+5
+5th
+1
+0
+Transmutation
+EGW
+Reaction
+120 feet
+1 round
+Transmute Rock
+5
+5th
+1
+1
+Transmutation
+XGE
+Action
+120 feet
+Instant
+Tree Stride
+5
+5th
+1
+0
+Conjuration
+PHB
+Action
+Self
+Max 1 min
+Wall of Force
+5
+5th
+2
+0
+Evocation
+PHB
+Action
+120 feet
+Max 10 mins
+Wall of Light
+5
+5th
+1
+1
+Evocation
+XGE
+Action
+120 feet
+Max 10 mins
+Wall of Stone
+5
+5th
+1
+1
+Evocation
+PHB
+Action
+120 feet
+Max 10 mins
+Wrath of Nature
+5
+5th
+2
+0
+Evocation
+XGE
+Action
+120 feet
+Max 1 min
+Arcane Gate
+6
+6th
+2
+0
+Conjuration
+PHB
+Action
+500 feet
+Max 10 mins
+Arcanist's Freezing Sphere
+6
+6th
+1
+1
+Evocation
+PHB
+Action
+300 feet
+Instant
+Arcanist's Instant Summons
+6
+6th
+2
+0
+Conjuration
+PHB
+1 min
+Touch
+Til Dispelled
+Arcanist's Irresistible Dance
+6
+6th
+1
+0
+Enchantment
+PHB
+Action
+30 feet
+Max 1 min
+Arcanist's Otherworldly Guise
+6
+6th
+2
+0
+Transmutation
+TCE
+Bonus
+Self
+Max 1 min
+Arcanist's Platinum Shield
+6
+6th
+2
+0
+Abjuration
+FTD
+Action
+60 feet
+Max 1 min
+Arcanist's Transformation
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+Self
+Max 10 mins
+Blade Barrier
+6
+6th
+1
+0
+Evocation
+PHB
+Action
+90 feet
+Max 10 mins
+Bones of the Earth
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+120 feet
+Instant
+Chain Lightning
+6
+6th
+2
+0
+Evocation
+PHB
+Action
+150 feet
+Instant
+Circle of Death
+6
+6th
+1
+0
+Necromancy
+PHB
+Action
+150 feet
+Instant
+Conjure Fey
+6
+6th
+2
+0
+Conjuration
+PHB
+Action
+90 feet
+Max 1 hr
+Contingency
+6
+6th
+2
+0
+Evocation
+PHB
+10 mins
+Self
+10 days
+Create Homunculus
+6
+6th
+2
+0
+Transmutation
+XGE
+1 hr
+120 feet
+Instant
+Create Undead
+6
+6th
+1
+1
+Necromancy
+PHB
+1 min
+10 feet
+Instant
+Disintegrate
+6
+6th
+2
+0
+Transmutation
+PHB
+Action
+60 feet
+Instant
+Druid Grove
+6
+6th
+1
+1
+Abjuration
+XGE
+10 mins
+Touch
+24 hrs
+Eyebite
+6
+6th
+2
+0
+Necromancy
+PHB
+Action
+Self
+Max 1 min
+Find the Path
+6
+6th
+2
+0
+Divination
+PHB
+1 min
+Self
+Max 1 day
+Flesh to Stone
+6
+6th
+2
+0
+Transmutation
+PHB
+Action
+60 feet
+Max 1 min
+Forbiddance
+6
+6th
+2
+0
+Abjuration
+PHB
+10 mins
+Touch
+1 day
+Globe of Invulnerability
+6
+6th
+2
+0
+Abjuration
+PHB
+Action
+Self
+Max 1 min
+Gravity Fissure
+6
+6th
+1
+0
+Evocation
+EGW
+Action
+Self
+Instant
+Guards and Wards
+6
+6th
+1
+1
+Abjuration
+PHB
+10 mins
+Touch
+24 hrs
+Harm
+6
+6th
+1
+0
+Necromancy
+PHB
+Action
+60 feet
+Instant
+Heal
+6
+6th
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Heroes' Feast
+6
+6th
+1
+0
+Conjuration
+PHB
+10 mins
+30 feet
+Instant
+Investiture of Flame
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+Self
+Max 10 mins
+Investiture of Ice
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+Self
+Max 10 mins
+Investiture of Stone
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+Self
+Max 10 mins
+Investiture of Wind
+6
+6th
+2
+0
+Transmutation
+XGE
+Action
+Self
+Max 10 mins
+Magic Jar
+6
+6th
+1
+1
+Necromancy
+PHB
+1 min
+Self
+Til Dispelled
+Mass Suggestion
+6
+6th
+1
+1
+Enchantment
+PHB
+Action
+60 feet
+24 hrs
+Mental Prison
+6
+6th
+2
+0
+Illusion
+XGE
+Action
+60 feet
+Max 1 min
+Move Earth
+6
+6th
+2
+0
+Transmutation
+PHB
+Action
+120 feet
+Max 2 hrs
+Otherworldly Form
+6
+6th
+2
+0
+Transmutation
+UA
+Action
+Self
+Max 1 min
+Planar Ally
+6
+6th
+1
+1
+Conjuration
+PHB
+Action
+60 feet
+Instant
+Primordial Ward
+6
+6th
+1
+0
+Abjuration
+XGE
+Action
+Self
+Max 1 min
+Programmed Illusion
+6
+6th
+2
+0
+Illusion
+PHB
+Action
+120 feet
+Til Dispelled
+Psychic Crush
+6
+6th
+1
+0
+Enchantment
+UA
+Action
+60 feet
+1 min
+Scatter
+6
+6th
+1
+0
+Conjuration
+XGE
+Action
+30 feet
+Instant
+Soul Cage
+6
+6th
+1
+1
+Necromancy
+XGE
+Special
+60 feet
+8 hrs
+Summon Fiend
+6
+6th
+1
+1
+Conjuration
+TCE
+Action
+90 feet
+Max 1 hr
+Sunbeam
+6
+6th
+1
+0
+Evocation
+PHB
+Action
+Self
+Max 1 min
+Transport via Plants
+6
+6th
+1
+0
+Conjuration
+PHB
+Action
+10 feet
+1 round
+True Seeing
+6
+6th
+1
+0
+Divination
+PHB
+Action
+Touch
+1 hr
+Wall of Ice
+6
+6th
+2
+0
+Evocation
+PHB
+Action
+120 feet
+Max 10 mins
+Wall of Thorns
+6
+6th
+2
+0
+Conjuration
+PHB
+Action
+120 feet
+Max 10 mins
+Wind Walk
+6
+6th
+2
+0
+Transmutation
+PHB
+1 min
+30 feet
+8 hrs
+Word of Recall
+6
+6th
+1
+0
+Conjuration
+PHB
+Action
+5 feet
+Instant
+Arcanist's Magnificent Mansion
+7
+7th
+2
+0
+Conjuration
+PHB
+1 min
+300 feet
+24 hrs
+Arcanist's Sword
+7
+7th
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Max 1 min
+Conjure Celestial
+7
+7th
+2
+0
+Conjuration
+PHB
+1 min
+90 feet
+Max 1 hr
+Conjure Hezrou
+7
+7th
+2
+0
+Conjuration
+UA
+Action
+60 feet
+Max 1 hr
+Create Magen
+7
+7th
+2
+0
+Transmutation
+IDRotF
+1 hr
+Touch
+Instant
+Crown of Stars
+7
+7th
+2
+0
+Evocation
+XGE
+Action
+Self
+1 hr
+Delayed Blast Fireball
+7
+7th
+2
+0
+Evocation
+PHB
+Action
+150 feet
+Max 1 min
+Divine Word
+7
+7th
+2
+0
+Evocation
+PHB
+Bonus
+30 feet
+Instant
+Draconic Transformation
+7
+7th
+2
+0
+Transmutation
+FTD
+Bonus
+Self
+Max 1 min
+Dream of the Blue Veil
+7
+7th
+2
+0
+Conjuration
+PHB
+10 mins
+20 feet
+6 hrs
+Etherealness
+7
+7th
+1
+1
+Transmutation
+PHB
+Action
+Self
+8 hrs
+Finger of Death
+7
+7th
+1
+0
+Necromancy
+PHB
+Action
+60 feet
+Instant
+Fire Storm
+7
+7th
+1
+0
+Evocation
+PHB
+Action
+150 feet
+Instant
+Forcecage
+7
+7th
+2
+0
+Evocation
+PHB
+Action
+100 feet
+1 hr
+Mirage Arcane
+7
+7th
+2
+0
+Illusion
+PHB
+10 mins
+Sight
+10 days
+Plane Shift
+7
+7th
+2
+0
+Conjuration
+PHB
+Action
+Touch
+Instant
+Power Word Pain
+7
+7th
+2
+0
+Enchantment
+XGE
+Action
+60 feet
+Instant
+Prismatic Spray
+7
+7th
+1
+1
+Evocation
+PHB
+Action
+Self
+Instant
+Project Image
+7
+7th
+2
+0
+Illusion
+PHB
+Action
+500 Miles
+Max 1 day
+Regenerate
+7
+7th
+1
+0
+Transmutation
+PHB
+1 min
+Touch
+1 hr
+Resurrection
+7
+7th
+2
+0
+Necromancy
+PHB
+1 hr
+Touch
+Instant
+Reverse Gravity
+7
+7th
+2
+0
+Transmutation
+PHB
+Action
+100 feet
+Max 1 min
+Sequester
+7
+7th
+2
+0
+Transmutation
+PHB
+Action
+Touch
+Til Dispelled
+Simulacrum
+7
+7th
+2
+0
+Illusion
+PHB
+12 hrs
+Touch
+Til Dispelled
+Symbol
+7
+7th
+1
+1
+Abjuration
+PHB
+1 min
+Touch
+Til Dispelled
+Teleport
+7
+7th
+1
+1
+Conjuration
+PHB
+Action
+10 feet
+Instant
+Temple of the Gods
+7
+7th
+1
+1
+Conjuration
+XGE
+1 hr
+120 feet
+24 hrs
+Tether Essence
+7
+7th
+1
+0
+Necromancy
+EGW
+Action
+60 feet
+Max 1 hr
+Whirlwind
+7
+7th
+1
+1
+Evocation
+XGE
+Action
+300 feet
+Max 1 min
+Animal Shapes
+8
+8th
+1
+1
+Transmutation
+PHB
+Action
+30 feet
+Max 24 hrs
+Antimagic Field
+8
+8th
+1
+1
+Abjuration
+PHB
+Action
+Self
+Max 1 hr
+Antipathy-Sympathy
+8
+8th
+1
+1
+Enchantment
+PHB
+1 hr
+60 feet
+10 days
+Arcanist's Horrid Wilting
+8
+8th
+1
+0
+Necromancy
+XGE
+Action
+150 feet
+Instant
+Clone
+8
+8th
+2
+0
+Necromancy
+PHB
+1 hr
+Touch
+Instant
+Control Weather
+8
+8th
+1
+1
+Transmutation
+PHB
+10 mins
+Self
+Max 8 hrs
+Dark Star
+8
+8th
+2
+0
+Evocation
+EGW
+Action
+150 feet
+Max 1 min
+Demiplane
+8
+8th
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+1 hr
+Dominate Monster
+8
+8th
+1
+1
+Enchantment
+PHB
+Action
+60 feet
+Max 1 hr
+Earthquake
+8
+8th
+1
+1
+Evocation
+PHB
+Action
+500 feet
+Max 1 min
+Feeblemind
+8
+8th
+2
+0
+Enchantment
+PHB
+Action
+150 feet
+Instant
+Glibness
+8
+8th
+1
+0
+Transmutation
+PHB
+Action
+Self
+1 hr
+Holy Aura
+8
+8th
+1
+0
+Abjuration
+PHB
+Action
+Self
+Max 1 min
+Illusory Dragon
+8
+8th
+1
+1
+Illusion
+XGE
+Action
+120 feet
+Max 1 min
+Incendiary Cloud
+8
+8th
+2
+0
+Conjuration
+PHB
+Action
+150 feet
+Max 1 min
+Maddening Darkness
+8
+8th
+1
+0
+Evocation
+XGE
+Action
+150 feet
+Max 10 mins
+Maze
+8
+8th
+1
+0
+Conjuration
+PHB
+Action
+60 feet
+Max 10 mins
+Mighty Fortress
+8
+8th
+1
+1
+Conjuration
+XGE
+1 min
+1 mile
+Instant
+Mind Blank
+8
+8th
+1
+0
+Abjuration
+PHB
+Action
+Touch
+24 hrs
+Power Word Stun
+8
+8th
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+Instant
+Reality Break
+8
+8th
+2
+0
+Conjuration
+EGW
+Action
+60 feet
+Max 1 min
+Sunburst
+8
+8th
+1
+0
+Evocation
+PHB
+Action
+150 feet
+Instant
+Telepathy
+8
+8th
+2
+0
+Evocation
+PHB
+Action
+Unlimited
+24 hrs
+Tsunami
+8
+8th
+1
+1
+Conjuration
+PHB
+Action
+Sight
+Max 6 rounds
+Astral Projection
+9
+9th
+1
+1
+Necromancy
+PHB
+1 hr
+10 feet
+Special
+Blade of Disaster
+9
+9th
+2
+0
+Conjuration
+TCE
+Bonus
+60 feet
+Max  min
+Foresight
+9
+9th
+1
+0
+Divination
+PHB
+1 min
+Touch
+8 hrs
+Gate
+9
+9th
+2
+0
+Conjuration
+PHB
+Action
+60 feet
+Max  min
+Imprisonment
+9
+9th
+1
+1
+Abjuration
+PHB
+1 min
+30 feet
+Til Dispelled
+Invulnerability
+9
+9th
+1
+0
+Abjuration
+XGE
+Action
+Self
+Max 0 mins
+Mass Heal
+9
+9th
+1
+0
+Evocation
+PHB
+Action
+60 feet
+Instant
+Mass Polymorph
+9
+9th
+1
+1
+Transmutation
+XGE
+Action
+120 feet
+Max  hr
+Meteor Swarm
+9
+9th
+1
+0
+Evocation
+PHB
+Action
+1 mile
+Instant
+Power Word Heal
+9
+9th
+1
+0
+Evocation
+PHB
+Action
+Touch
+Instant
+Power Word Kill
+9
+9th
+1
+0
+Enchantment
+PHB
+Action
+60 feet
+Instant
+Prismatic Wall
+9
+9th
+1
+1
+Abjuration
+PHB
+Action
+60 feet
+10 mins
+Psychic Scream
+9
+9th
+2
+0
+Enchantment
+XGE
+Action
+90 feet
+Instant
+Ravenous Void
+9
+9th
+2
+0
+Evocation
+EGW
+Action
+1,000 feet
+Max 1 min
+Shapechange
+9
+9th
+1
+1
+Transmutation
+PHB
+Action
+Self
+Max  hr
+Storm of Vengeance
+9
+9th
+1
+1
+Conjuration
+PHB
+Action
+Sight
+Max  min
+Time Ravage
+9
+9th
+1
+0
+Necromancy
+EGW
+Action
+90 feet
+Instant
+Time Stop
+9
+9th
+1
+0
+Transmutation
+PHB
+Action
+Self
+Instant
+True Polymorph
+9
+9th
+1
+1
+Transmutation
+PHB
+Action
+30 feet
+Max  hr
+True Resurrection
+9
+9th
+2
+0
+Necromancy
+PHB
+1 hr
+Touch
+Instant
+Weird
+9
+9th
+1
+0
+Illusion
+PHB
+Action
+120 feet
+Max  min
+Wish
+9
+9th
+1
+1
+Conjuration
+PHB
+Action
+Self
+Instant

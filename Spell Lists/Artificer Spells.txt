@@ -1,0 +1,105 @@
+103
+Acid Splash
+Booming Blade
+Create Bonfire
+Dancing Lights
+Fire Bolt
+Frostbite
+Green-Flame Blade
+Guidance
+Light
+Lightning Lure
+Mage Hand
+Magic Stone
+Mending
+Message
+Poison Spray
+Prestidigitation
+Ray of Frost
+Resistance
+Shocking Grasp
+Spare the Dying
+Sword Burst
+Thorn Whip
+Thunderclap
+Absorb Elements
+Alarm
+Arcane Weapon
+Arcanist's Caustic Brew
+Catapult
+Cure Wounds
+Detect Magic
+Disguise Self
+Expeditious Retreat
+Faerie Fire
+False Life
+Feather Fall
+Grease
+Identify
+Jump
+Longstrider
+Purify Food and Drink
+Sanctuary
+Snare
+Aid
+Air Bubble
+Alter Self
+Arcane Lock
+Blur
+Continual Flame
+Create Spelljamming Helm
+Darkvision
+Enhance Ability
+Enlarge-Reduce
+Heat Metal
+Invisibility
+Kinetic Jaunt
+Lesser Restoration
+Levitate
+Magic Mouth
+Magic Weapon
+Protection from Poison
+Pyrotechnics
+Rope Trick
+See Invisibility
+Skywrite
+Spider Climb
+Vortex Warp
+Web
+Arcanist's Stride
+Blink
+Catnap
+Create Food and Water
+Dispel Magic
+Elemental Weapon
+Flame Arrows
+Flame Stride
+Fly
+Glyph of Warding
+Haste
+Intellect Fortress
+Linked Glyphs
+Protection from Energy
+Revivify
+Tiny Servant
+Water Breathing
+Water Walk
+Arcane Eye
+Arcanist's Faithful Hound
+Arcanist's Private Sanctum
+Arcanist's Resilient Sphere
+Arcanist's Secret Chest
+Create Spelljamming Helm
+Elemental Bane
+Fabricate
+Freedom of Movement
+Stone Shape
+Stoneskin
+Summon Construct
+Animate Objects
+Arcanist's Hand
+Creation
+Greater Restoration
+Skill Empowerment
+Transmute Rock
+Wall of Stone

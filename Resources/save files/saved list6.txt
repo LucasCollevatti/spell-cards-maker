@@ -1,0 +1,558 @@
+557
+Acid Splash
+Booming Blade
+Create Bonfire
+Dancing Lights
+Fire Bolt
+Frostbite
+Green-Flame Blade
+Guidance
+Light
+Lightning Lure
+Mage Hand
+Magic Stone
+Mending
+Message
+Poison Spray
+Prestidigitation
+Ray of Frost
+Resistance
+Shocking Grasp
+Spare the Dying
+Sword Burst
+Thorn Whip
+Thunderclap
+Absorb Elements
+Alarm
+Arcane Weapon
+Arcanist's Caustic Brew
+Catapult
+Cure Wounds
+Detect Magic
+Disguise Self
+Expeditious Retreat
+Faerie Fire
+False Life
+Feather Fall
+Grease
+Identify
+Jump
+Longstrider
+Purify Food and Drink
+Sanctuary
+Snare
+Aid
+Alter Self
+Arcane Lock
+Blur
+Continual Flame
+Darkvision
+Enhance Ability
+Enlarge-Reduce
+Heat Metal
+Invisibility
+Kinetic Jaunt
+Lesser Restoration
+Levitate
+Magic Mouth
+Magic Weapon
+Protection from Poison
+Pyrotechnics
+Rope Trick
+See Invisibility
+Skywrite
+Spider Climb
+Vortex Warp
+Web
+Arcanist's Stride
+Blink
+Catnap
+Create Food and Water
+Dispel Magic
+Elemental Weapon
+Flame Arrows
+Flame Stride
+Fly
+Glyph of Warding
+Haste
+Intellect Fortress
+Linked Glyphs
+Protection from Energy
+Revivify
+Tiny Servant
+Water Breathing
+Water Walk
+Arcane Eye
+Arcanist's Faithful Hound
+Arcanist's Private Sanctum
+Arcanist's Resilient Sphere
+Arcanist's Secret Chest
+Elemental Bane
+Fabricate
+Freedom of Movement
+Stone Shape
+Stoneskin
+Summon Construct
+Animate Objects
+Arcanist's Hand
+Creation
+Greater Restoration
+Skill Empowerment
+Transmute Rock
+Wall of Stone
+Blade Ward
+Friends
+Minor Illusion
+True Strike
+Vicious Mockery
+Animal Friendship
+Arcanist's Hideous Laughter
+Bane
+Charm Person
+Color Spray
+Command
+Comprehend Languages
+Dissonant Whispers
+Distort Value
+Earth Tremor
+Guiding Hand
+Healing Word
+Heroism
+Illusory Script
+Puppet
+Sense Emotion
+Silent Image
+Silvery Barbs
+Sleep
+Speak with Animals
+Sudden Awakening
+Thunderwave
+Unearthly Chorus
+Unseen Servant
+Animal Messenger
+Arcanist's Mischief
+Blindness-Deafness
+Borrowed Knowledge
+Calm Emotions
+Cloud of Daggers
+Crown of Madness
+Detect Thoughts
+Enthrall
+Gift of Gab
+Hold Person
+Knock
+Locate Animals or Plants
+Locate Object
+Mirror Image
+Phantasmal Force
+Shatter
+Silence
+Suggestion
+Warding Wind
+Zone of Truth
+Arcanist's Tiny Hut
+Bestow Curse
+Clairvoyance
+Enemies Abound
+Fast Friends
+Fear
+Feign Death
+Hypnotic Pattern
+Major Image
+Mass Healing Word
+Motivational Speech
+Nondetection
+Plant Growth
+Sending
+Slow
+Speak with Dead
+Speak with Plants
+Stinking Cloud
+Tongues
+Arcanist's Psychic Lance
+Charm Monster
+Compulsion
+Confusion
+Dimension Door
+Greater Invisibility
+Hallucinatory Terrain
+Locate Creature
+Phantasmal Killer
+Polymorph
+Arcanist's Telepathic Bond
+Awaken
+Dominate Person
+Dream
+Geas
+Hold Monster
+Legend Lore
+Mass Cure Wounds
+Mislead
+Modify Memory
+Planar Binding
+Raise Dead
+Scrying
+Seeming
+Synaptic Static
+Teleportation Circle
+Arcanist's Irresistible Dance
+Eyebite
+Find the Path
+Guards and Wards
+Heroes' Feast
+Mass Suggestion
+Programmed Illusion
+True Seeing
+Arcanist's Magnificent Mansion
+Arcanist's Sword
+Dream of the Blue Veil
+Etherealness
+Forcecage
+Mirage Arcane
+Prismatic Spray
+Project Image
+Regenerate
+Resurrection
+Symbol
+Teleport
+Antipathy-Sympathy
+Dominate Monster
+Feeblemind
+Glibness
+Mind Blank
+Power Word Stun
+Foresight
+Mass Polymorph
+Power Word Heal
+Power Word Kill
+Prismatic Wall
+Psychic Scream
+True Polymorph
+Hand of Radiance
+Sacred Flame
+Thaumaturgy
+Toll the Dead
+Virtue
+Word of Radiance
+Bless
+Ceremony
+Create or Destroy Water
+Detect Evil and Good
+Detect Poison and Disease
+Guiding Bolt
+Inflict Wounds
+Protection from Evil and Good
+Shield of Faith
+Augury
+Find Traps
+Gentle Repose
+Prayer of Healing
+Spiritual Weapon
+Warding Bond
+Animate Dead
+Aura of Vitality
+Beacon of Hope
+Daylight
+Incite Greed
+Life Transference
+Magic Circle
+Meld into Stone
+Remove Curse
+Spirit Guardians
+Spirit Shroud
+Aura of Life
+Aura of Purity
+Banishment
+Control Water
+Death Ward
+Divination
+Guardian of Faith
+Commune
+Contagion
+Dawn
+Dispel Evil and Good
+Flame Strike
+Hallow
+Holy Weapon
+Insect Plague
+Summon Celestial
+Blade Barrier
+Create Undead
+Forbiddance
+Harm
+Heal
+Otherworldly Form
+Planar Ally
+Sunbeam
+Word of Recall
+Conjure Celestial
+Divine Word
+Fire Storm
+Plane Shift
+Temple of the Gods
+Antimagic Field
+Control Weather
+Earthquake
+Holy Aura
+Sunburst
+Astral Projection
+Gate
+Mass Heal
+True Resurrection
+Control Flames
+Druidcraft
+Gust
+Infestation
+Mold Earth
+Primal Savagery
+Produce Flame
+Shape Water
+Shillelagh
+Beast Bond
+Entangle
+Fog Cloud
+Goodberry
+Ice Knife
+Wild Cunning
+Barkskin
+Beast Sense
+Dust Devil
+Earthbind
+Flame Blade
+Flaming Sphere
+Gust of Wind
+Healing Spirit
+Moonbeam
+Pass without Trace
+Spike Growth
+Summon Beast
+Wither and Bloom
+Call Lightning
+Conjure Animals
+Erupting Earth
+Sleet Storm
+Summon Fey
+Tidal Wave
+Wall of Water
+Wind Wall
+Blight
+Conjure Minor Elementals
+Conjure Woodland Beings
+Dominate Beast
+Fire Shield
+Giant Insect
+Grasping Vine
+Guardian of Nature
+Ice Storm
+Summon Elemental
+Wall of Fire
+Watery Sphere
+Antilife Shell
+Commune with Nature
+Cone of Cold
+Conjure Elemental
+Control Winds
+Maelstrom
+Reincarnate
+Summon Draconic Spirit
+Tree Stride
+Wrath of Nature
+Bones of the Earth
+Conjure Fey
+Druid Grove
+Flesh to Stone
+Investiture of Flame
+Investiture of Ice
+Investiture of Stone
+Investiture of Wind
+Move Earth
+Primordial Ward
+Transport via Plants
+Wall of Thorns
+Wind Walk
+Draconic Transformation
+Reverse Gravity
+Whirlwind
+Animal Shapes
+Incendiary Cloud
+Tsunami
+Shapechange
+Storm of Vengeance
+Compelled Duel
+Divine Favor
+Searing Smite
+Thunderous Smite
+Wrathful Smite
+Branding Smite
+Find Steed
+Find Vehicle
+Blinding Smite
+Crusader's Mantle
+Find Greater Steed
+Staggering Smite
+Banishing Smite
+Circle of Power
+Destructive Wave
+Ensnaring Strike
+Hail of Thorns
+Hunter's Mark
+Zephyr Strike
+Cordon of Arrows
+Conjure Barrage
+Lightning Arrow
+Conjure Volley
+Steel Wind Strike
+Swift Quiver
+Chill Touch
+Mind Sliver
+On-Off
+Acid Stream
+Burning Hands
+Chaos Bolt
+Chromatic Orb
+Id Insinuation
+Infallible Relay
+Mage Armor
+Magic Missile
+Ray of Sickness
+Remote Access
+Shield
+Witch Bolt
+Arcane Hacking
+Arcanist's Binding Ice
+Arcanist's Earthen Grasp
+Arcanist's Mind Whip
+Arcanist's Scorcher
+Arcanist's Snowball Swarm
+Darkness
+Digital Phantom
+Dragon's Breath
+Mental Barrier
+Mind Spike
+Mind Thrust
+Misty Step
+Scorching Ray
+Shadow Blade
+Thought Shield
+Arcanist's Minute Meteors
+Conjure Lesser Demon
+Counterspell
+Fireball
+Gaseous Form
+Haywire
+Invisibility to Cameras
+Lightning Bolt
+Protection from Ballistics
+Psionic Blast
+Thunder Step
+Vampiric Touch
+Conjure Barlgura
+Conjure Knowbot
+Conjure Shadow Demon
+Ego Whip
+Sickening Radiance
+Storm Sphere
+Synchronicity
+System Backdoor
+Vitriolic Sphere
+Cloudkill
+Commune with City
+Conjure Vrock
+Enervation
+Far Step
+Immolation
+Shutdown
+Telekinesis
+Wall of Light
+Arcane Gate
+Arcanist's Freezing Sphere
+Arcanist's Otherworldly Guise
+Arcanist's Platinum Shield
+Chain Lightning
+Circle of Death
+Disintegrate
+Globe of Invulnerability
+Mental Prison
+Psychic Crush
+Scatter
+Conjure Hezrou
+Crown of Stars
+Delayed Blast Fireball
+Finger of Death
+Power Word Pain
+Arcanist's Horrid Wilting
+Blade of Disaster
+Meteor Swarm
+Time Stop
+Wish
+Eldritch Blast
+Armor of Agathys
+Arms of Hadar
+Cause Fear
+Healing Elixir
+Hellish Rebuke
+Hex
+Flock of Familiars
+Ray of Enfeeblement
+Hunger of Hadar
+Summon Lesser Demons
+Summon Shadowspawn
+Summon Undead
+Arcanist's Speedy Courier
+Shadow of Moil
+Summon Aberration
+Summon Greater Demon
+Contact Other Plane
+Danse Macabre
+Infernal Calling
+Negative Energy Flood
+Soul Cage
+Summon Fiend
+Demiplane
+Maddening Darkness
+Imprisonment
+Weird
+Encode Thoughts
+Sapping Sting
+Arcanist's Floating Disk
+Arcanist's Magic Missile
+Find Familiar
+Frost Fingers
+Gift of Alacrity
+Magnify Gravity
+Arcanist's Acid Arrow
+Arcanist's Glowing Coin
+Arcanist's Magic Aura
+Fortune's Favor
+Immovable Object
+Wristpocket
+Arcanist's Tower
+Phantom Steed
+Pulse Wave
+Wall of Sand
+Arcanist's Black Tentacles
+Gravity Sinkhole
+Passwall
+Temporal Shunt
+Wall of Force
+Arcanist's Instant Summons
+Arcanist's Transformation
+Contingency
+Create Homunculus
+Gravity Fissure
+Magic Jar
+Wall of Ice
+Create Magen
+Sequester
+Simulacrum
+Tether Essence
+Clone
+Dark Star
+Illusory Dragon
+Maze
+Mighty Fortress
+Reality Break
+Telepathy
+Invulnerability
+Ravenous Void
+Time Ravage

@@ -1,0 +1,104 @@
+103
+Air Bubble
+Acid Splash
+Create Bonfire
+Infestation
+Mage Hand
+Poison Spray
+Produce Flame
+Sword Burst
+Arcanist's Floating Disk
+Arms of Hadar
+Ensnaring Strike
+Entangle
+Find Familiar
+Fog Cloud
+Grease
+Hail of Thorns
+Healing Elixir
+Ice Knife
+Unseen Servant
+Cloud of Daggers
+Dust Devil
+Find Steed
+Find Vehicle
+Flaming Sphere
+Flock of Familiars
+Healing Spirit
+Misty Step
+Summon Beast
+Vortex Warp
+Web
+Wristpocket
+Arcanist's Tower
+Call Lightning
+Conjure Animals
+Conjure Barrage
+Conjure Lesser Demon
+Create Food and Water
+Hunger of Hadar
+Sleet Storm
+Spirit Guardians
+Stinking Cloud
+Summon Fey
+Summon Lesser Demons
+Summon Shadowspawn
+Thunder Step
+Tidal Wave
+Arcanist's Black Tentacles
+Arcanist's Faithful Hound
+Arcanist's Secret Chest
+Arcanist's Speedy Courier
+Conjure Barlgura
+Conjure Knowbot
+Conjure Minor Elementals
+Conjure Shadow Demon
+Conjure Woodland Beings
+Dimension Door
+Find Greater Steed
+Grasping Vine
+Guardian of Faith
+Summon Aberration
+Summon Construct
+Summon Elemental
+Summon Greater Demon
+Watery Sphere
+Cloudkill
+Conjure Elemental
+Conjure Volley
+Conjure Vrock
+Far Step
+Infernal Calling
+Insect Plague
+Steel Wind Strike
+Summon Celestial
+Summon Draconic Spirit
+Teleportation Circle
+Tree Stride
+Arcane Gate
+Arcanist's Instant Summons
+Conjure Fey
+Heroes' Feast
+Planar Ally
+Scatter
+Summon Fiend
+Transport via Plants
+Wall of Thorns
+Word of Recall
+Arcanist's Magnificent Mansion
+Conjure Celestial
+Conjure Hezrou
+Dream of the Blue Veil
+Plane Shift
+Teleport
+Temple of the Gods
+Demiplane
+Incendiary Cloud
+Maze
+Mighty Fortress
+Reality Break
+Tsunami
+Blade of Disaster
+Gate
+Storm of Vengeance
+Wish

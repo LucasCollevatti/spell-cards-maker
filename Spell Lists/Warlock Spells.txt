@@ -1,0 +1,165 @@
+164
+Blade Ward
+Booming Blade
+Chill Touch
+Create Bonfire
+Eldritch Blast
+Friends
+Frostbite
+Green-Flame Blade
+Infestation
+Lightning Lure
+Mage Hand
+Magic Stone
+Mind Sliver
+Minor Illusion
+On-Off
+Poison Spray
+Prestidigitation
+Sword Burst
+Thunderclap
+Toll the Dead
+True Strike
+Armor of Agathys
+Arms of Hadar
+Cause Fear
+Charm Person
+Comprehend Languages
+Distort Value
+Expeditious Retreat
+Healing Elixir
+Hellish Rebuke
+Hex
+Id Insinuation
+Illusory Script
+Infallible Relay
+Protection from Evil and Good
+Puppet
+Remote Access
+Sense Emotion
+Unseen Servant
+Witch Bolt
+Arcane Hacking
+Borrowed Knowledge
+Cloud of Daggers
+Crown of Madness
+Darkness
+Digital Phantom
+Earthbind
+Enthrall
+Find Vehicle
+Flock of Familiars
+Hold Person
+Invisibility
+Mental Barrier
+Mind Spike
+Mind Thrust
+Mirror Image
+Misty Step
+Ray of Enfeeblement
+Shadow Blade
+Shatter
+Spider Climb
+Suggestion
+Thought Shield
+Counterspell
+Dispel Magic
+Enemies Abound
+Fear
+Fly
+Gaseous Form
+Haywire
+Hunger of Hadar
+Hypnotic Pattern
+Incite Greed
+Intellect Fortress
+Invisibility to Cameras
+Magic Circle
+Major Image
+Protection from Ballistics
+Psionic Blast
+Remove Curse
+Spirit Shroud
+Summon Fey
+Summon Lesser Demons
+Summon Shadowspawn
+Summon Undead
+Thunder Step
+Tongues
+Vampiric Touch
+Arcanist's Psychic Lance
+Arcanist's Speedy Courier
+Banishment
+Blight
+Charm Monster
+Conjure Knowbot
+Dimension Door
+Ego Whip
+Elemental Bane
+Hallucinatory Terrain
+Shadow of Moil
+Sickening Radiance
+Summon Aberration
+Summon Greater Demon
+Synchronicity
+System Backdoor
+Commune with City
+Contact Other Plane
+Danse Macabre
+Dream
+Enervation
+Far Step
+Hold Monster
+Infernal Calling
+Mislead
+Modify Memory
+Negative Energy Flood
+Planar Binding
+Scrying
+Shutdown
+Synaptic Static
+Teleportation Circle
+Wall of Light
+Arcane Gate
+Arcanist's Otherworldly Guise
+Circle of Death
+Conjure Fey
+Create Undead
+Eyebite
+Flesh to Stone
+Investiture of Flame
+Investiture of Ice
+Investiture of Stone
+Investiture of Wind
+Mass Suggestion
+Mental Prison
+Otherworldly Form
+Psychic Crush
+Scatter
+Soul Cage
+Summon Fiend
+True Seeing
+Crown of Stars
+Dream of the Blue Veil
+Etherealness
+Finger of Death
+Forcecage
+Plane Shift
+Power Word Pain
+Project Image
+Arcanist's Horrid Wilting
+Demiplane
+Dominate Monster
+Feeblemind
+Glibness
+Maddening Darkness
+Power Word Stun
+Astral Projection
+Blade of Disaster
+Foresight
+Imprisonment
+Power Word Kill
+Psychic Scream
+Shapechange
+True Polymorph
+Weird

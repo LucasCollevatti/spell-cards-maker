@@ -1,0 +1,59 @@
+58
+Blade Ward
+Resistance
+Virtue
+Absorb Elements
+Alarm
+Armor of Agathys
+Mage Armor
+Protection from Evil and Good
+Sanctuary
+Shield
+Shield of Faith
+Snare
+Aid
+Arcane Lock
+Digital Phantom
+Lesser Restoration
+Mental Barrier
+Pass without Trace
+Protection from Poison
+Thought Shield
+Warding Bond
+Beacon of Hope
+Counterspell
+Dispel Magic
+Glyph of Warding
+Intellect Fortress
+Linked Glyphs
+Magic Circle
+Nondetection
+Protection from Ballistics
+Protection from Energy
+Remove Curse
+Arcanist's Private Sanctum
+Aura of Life
+Aura of Purity
+Banishment
+Death Ward
+Freedom of Movement
+Stoneskin
+Antilife Shell
+Banishing Smite
+Circle of Power
+Dispel Evil and Good
+Greater Restoration
+Planar Binding
+Arcanist's Platinum Shield
+Druid Grove
+Forbiddance
+Globe of Invulnerability
+Guards and Wards
+Primordial Ward
+Symbol
+Antimagic Field
+Holy Aura
+Mind Blank
+Imprisonment
+Invulnerability
+Prismatic Wall

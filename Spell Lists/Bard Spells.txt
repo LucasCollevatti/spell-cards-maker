@@ -1,0 +1,163 @@
+162
+Blade Ward
+Dancing Lights
+Friends
+Light
+Mage Hand
+Mending
+Message
+Minor Illusion
+Prestidigitation
+Thunderclap
+True Strike
+Vicious Mockery
+Animal Friendship
+Arcanist's Hideous Laughter
+Bane
+Charm Person
+Color Spray
+Command
+Comprehend Languages
+Cure Wounds
+Detect Magic
+Disguise Self
+Dissonant Whispers
+Distort Value
+Earth Tremor
+Faerie Fire
+Feather Fall
+Guiding Hand
+Healing Word
+Heroism
+Identify
+Illusory Script
+Longstrider
+Puppet
+Sense Emotion
+Silent Image
+Silvery Barbs
+Sleep
+Speak with Animals
+Sudden Awakening
+Thunderwave
+Unearthly Chorus
+Unseen Servant
+Aid
+Animal Messenger
+Arcanist's Mischief
+Blindness-Deafness
+Borrowed Knowledge
+Calm Emotions
+Cloud of Daggers
+Crown of Madness
+Detect Thoughts
+Enhance Ability
+Enlarge-Reduce
+Enthrall
+Gift of Gab
+Heat Metal
+Hold Person
+Invisibility
+Kinetic Jaunt
+Knock
+Lesser Restoration
+Locate Animals or Plants
+Locate Object
+Magic Mouth
+Mirror Image
+Phantasmal Force
+Pyrotechnics
+See Invisibility
+Shatter
+Silence
+Skywrite
+Suggestion
+Warding Wind
+Zone of Truth
+Arcanist's Tiny Hut
+Bestow Curse
+Catnap
+Clairvoyance
+Dispel Magic
+Enemies Abound
+Fast Friends
+Fear
+Feign Death
+Glyph of Warding
+Hypnotic Pattern
+Intellect Fortress
+Linked Glyphs
+Major Image
+Mass Healing Word
+Motivational Speech
+Nondetection
+Plant Growth
+Sending
+Slow
+Speak with Dead
+Speak with Plants
+Stinking Cloud
+Tongues
+Arcanist's Psychic Lance
+Charm Monster
+Compulsion
+Confusion
+Dimension Door
+Freedom of Movement
+Greater Invisibility
+Hallucinatory Terrain
+Locate Creature
+Phantasmal Killer
+Polymorph
+Animate Objects
+Arcanist's Telepathic Bond
+Awaken
+Dominate Person
+Dream
+Geas
+Greater Restoration
+Hold Monster
+Legend Lore
+Mass Cure Wounds
+Mislead
+Modify Memory
+Planar Binding
+Raise Dead
+Scrying
+Seeming
+Skill Empowerment
+Synaptic Static
+Teleportation Circle
+Arcanist's Irresistible Dance
+Eyebite
+Find the Path
+Guards and Wards
+Heroes' Feast
+Mass Suggestion
+Programmed Illusion
+True Seeing
+Arcanist's Magnificent Mansion
+Arcanist's Sword
+Dream of the Blue Veil
+Etherealness
+Forcecage
+Mirage Arcane
+Prismatic Spray
+Project Image
+Regenerate
+Resurrection
+Symbol
+Teleport
+Antipathy-Sympathy
+Dominate Monster
+Feeblemind
+Glibness
+Mind Blank
+Power Word Stun
+Foresight
+Mass Polymorph
+Power Word Heal
+Power Word Kill
+Prismatic Wall
+Psychic Scream
+True Polymorph

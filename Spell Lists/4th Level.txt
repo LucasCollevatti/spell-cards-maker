@@ -1,0 +1,58 @@
+57
+Arcane Eye
+Arcanist's Black Tentacles
+Arcanist's Faithful Hound
+Arcanist's Private Sanctum
+Arcanist's Psychic Lance
+Arcanist's Resilient Sphere
+Arcanist's Secret Chest
+Arcanist's Speedy Courier
+Aura of Life
+Aura of Purity
+Banishment
+Blight
+Charm Monster
+Compulsion
+Confusion
+Conjure Barlgura
+Conjure Knowbot
+Conjure Minor Elementals
+Conjure Shadow Demon
+Conjure Woodland Beings
+Control Water
+Death Ward
+Dimension Door
+Divination
+Dominate Beast
+Ego Whip
+Elemental Bane
+Fabricate
+Find Greater Steed
+Fire Shield
+Freedom of Movement
+Giant Insect
+Grasping Vine
+Gravity Sinkhole
+Greater Invisibility
+Guardian of Faith
+Guardian of Nature
+Hallucinatory Terrain
+Ice Storm
+Locate Creature
+Phantasmal Killer
+Polymorph
+Shadow of Moil
+Sickening Radiance
+Staggering Smite
+Stone Shape
+Stoneskin
+Storm Sphere
+Summon Aberration
+Summon Construct
+Summon Elemental
+Summon Greater Demon
+Synchronicity
+System Backdoor
+Vitriolic Sphere
+Wall of Fire
+Watery Sphere

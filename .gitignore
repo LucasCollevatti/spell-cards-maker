@@ -1,0 +1,34 @@
+# --- IGNORAR APENAS AS IMAGENS DE "Individual Spells" ---
+# Mantém a estrutura de pastas, mas não versiona os arquivos de imagem.
+/Individual Spells/**/*.png
+/Individual Spells/**/*.jpg
+/Individual Spells/**/*.jpeg
+/Individual Spells/**/*.gif
+/Individual Spells/**/*.webp
+/Individual Spells/**/*.bmp
+
+# Se quiser manter algum arquivo de texto de documentação lá dentro:
+!/Individual Spells/**/*.txt
+
+# --- ARQUIVOS DE IDE / PROJETO QUE SÃO LIXO NO GIT ---
+.vscode/
+.vs/
+*.code-workspace
+
+# Arquivos temporários/backup
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+*~
+
+# Arquivos de build de outras ferramentas comuns (se aparecerem)
+dist/
+build/
+out/
+
+# --- IMPORTANTE: NÃO IGNORAR DLL NEM EXE ---
+# (não coloque aqui padrões tipo *.dll ou *.exe, o app precisa deles)
+

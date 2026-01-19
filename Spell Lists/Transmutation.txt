@@ -1,0 +1,112 @@
+111
+Control Flames
+Druidcraft
+Gust
+Magic Stone
+Mending
+Message
+Mold Earth
+On-Off
+Prestidigitation
+Primal Savagery
+Shape Water
+Shillelagh
+Thaumaturgy
+Thorn Whip
+Arcane Weapon
+Catapult
+Create Spelljamming Helm
+Create or Destroy Water
+Expeditious Retreat
+Feather Fall
+Goodberry
+Jump
+Longstrider
+Magnify Gravity
+Purify Food and Drink
+Remote Access
+Wild Cunning
+Zephyr Strike
+Alter Self
+Arcane Hacking
+Arcanist's Earthen Grasp
+Barkskin
+Cordon of Arrows
+Darkvision
+Dragon's Breath
+Earthbind
+Enhance Ability
+Enlarge-Reduce
+Heat Metal
+Immovable Object
+Kinetic Jaunt
+Knock
+Levitate
+Magic Weapon
+Pyrotechnics
+Rope Trick
+Skywrite
+Spider Climb
+Spike Growth
+Arcanist's Stride
+Blink
+Elemental Weapon
+Erupting Earth
+Flame Arrows
+Flame Stride
+Fly
+Gaseous Form
+Haste
+Lightning Arrow
+Meld into Stone
+Plant Growth
+Slow
+Speak with Plants
+Tiny Servant
+Water Breathing
+Water Walk
+Control Water
+Elemental Bane
+Fabricate
+Giant Insect
+Guardian of Nature
+Polymorph
+Stone Shape
+System Backdoor
+Animate Objects
+Awaken
+Control Winds
+Passwall
+Reincarnate
+Shutdown
+Skill Empowerment
+Swift Quiver
+Telekinesis
+Temporal Shunt
+Transmute Rock
+Arcanist's Otherworldly Guise
+Arcanist's Transformation
+Bones of the Earth
+Create Homunculus
+Disintegrate
+Flesh to Stone
+Investiture of Flame
+Investiture of Ice
+Investiture of Stone
+Investiture of Wind
+Move Earth
+Otherworldly Form
+Wind Walk
+Create Magen
+Draconic Transformation
+Etherealness
+Regenerate
+Reverse Gravity
+Sequester
+Animal Shapes
+Control Weather
+Glibness
+Mass Polymorph
+Shapechange
+Time Stop
+True Polymorph

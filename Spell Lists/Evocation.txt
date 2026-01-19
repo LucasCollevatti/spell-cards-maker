@@ -1,0 +1,114 @@
+113
+Booming Blade
+Dancing Lights
+Eldritch Blast
+Fire Bolt
+Frostbite
+Green-Flame Blade
+Hand of Radiance
+Light
+Lightning Lure
+Ray of Frost
+Sacred Flame
+Shocking Grasp
+Thunderclap
+Word of Radiance
+Acid Stream
+Arcanist's Caustic Brew
+Arcanist's Magic Missile
+Burning Hands
+Ceremony
+Chaos Bolt
+Chromatic Orb
+Cure Wounds
+Divine Favor
+Earth Tremor
+Faerie Fire
+Frost Fingers
+Guiding Bolt
+Healing Word
+Hellish Rebuke
+Magic Missile
+Searing Smite
+Thunderous Smite
+Thunderwave
+Witch Bolt
+Wrathful Smite
+Arcanist's Acid Arrow
+Arcanist's Binding Ice
+Arcanist's Scorcher
+Arcanist's Snowball Swarm
+Branding Smite
+Continual Flame
+Darkness
+Flame Blade
+Gust of Wind
+Moonbeam
+Prayer of Healing
+Scorching Ray
+Shatter
+Spiritual Weapon
+Warding Wind
+Arcanist's Minute Meteors
+Arcanist's Tiny Hut
+Aura of Vitality
+Blinding Smite
+Crusader's Mantle
+Daylight
+Fireball
+Lightning Bolt
+Mass Healing Word
+Psionic Blast
+Pulse Wave
+Sending
+Wall of Sand
+Wall of Water
+Wind Wall
+Arcanist's Resilient Sphere
+Fire Shield
+Gravity Sinkhole
+Ice Storm
+Sickening Radiance
+Staggering Smite
+Storm Sphere
+Vitriolic Sphere
+Wall of Fire
+Arcanist's Hand
+Cone of Cold
+Dawn
+Destructive Wave
+Flame Strike
+Hallow
+Holy Weapon
+Immolation
+Maelstrom
+Mass Cure Wounds
+Wall of Force
+Wall of Light
+Wall of Stone
+Wrath of Nature
+Arcanist's Freezing Sphere
+Blade Barrier
+Chain Lightning
+Contingency
+Gravity Fissure
+Heal
+Sunbeam
+Wall of Ice
+Arcanist's Sword
+Crown of Stars
+Delayed Blast Fireball
+Divine Word
+Fire Storm
+Forcecage
+Prismatic Spray
+Whirlwind
+Dark Star
+Earthquake
+Maddening Darkness
+Sunburst
+Telepathy
+Mass Heal
+Meteor Swarm
+Power Word Heal
+Ravenous Void

@@ -1,0 +1,93 @@
+92
+Aid
+Air Bubble
+Alter Self
+Animal Messenger
+Arcane Hacking
+Arcane Lock
+Arcanist's Acid Arrow
+Arcanist's Binding Ice
+Arcanist's Earthen Grasp
+Arcanist's Glowing Coin
+Arcanist's Magic Aura
+Arcanist's Mind Whip
+Arcanist's Mischief
+Arcanist's Scorcher
+Arcanist's Snowball Swarm
+Augury
+Barkskin
+Beast Sense
+Blindness-Deafness
+Blur
+Borrowed Knowledge
+Branding Smite
+Calm Emotions
+Cloud of Daggers
+Continual Flame
+Cordon of Arrows
+Crown of Madness
+Darkness
+Darkvision
+Detect Thoughts
+Digital Phantom
+Dragon's Breath
+Dust Devil
+Earthbind
+Enhance Ability
+Enlarge-Reduce
+Enthrall
+Find Steed
+Find Traps
+Find Vehicle
+Flame Blade
+Flaming Sphere
+Flock of Familiars
+Fortune's Favor
+Gentle Repose
+Gift of Gab
+Gust of Wind
+Healing Spirit
+Heat Metal
+Hold Person
+Immovable Object
+Invisibility
+Kinetic Jaunt
+Knock
+Lesser Restoration
+Levitate
+Locate Animals or Plants
+Locate Object
+Magic Mouth
+Magic Weapon
+Mental Barrier
+Mind Spike
+Mind Thrust
+Mirror Image
+Misty Step
+Moonbeam
+Pass without Trace
+Phantasmal Force
+Prayer of Healing
+Protection from Poison
+Pyrotechnics
+Ray of Enfeeblement
+Rope Trick
+Scorching Ray
+See Invisibility
+Shadow Blade
+Shatter
+Silence
+Skywrite
+Spider Climb
+Spike Growth
+Spiritual Weapon
+Suggestion
+Summon Beast
+Thought Shield
+Vortex Warp
+Warding Bond
+Warding Wind
+Web
+Wither and Bloom
+Wristpocket
+Zone of Truth
